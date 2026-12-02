@@ -1,0 +1,216 @@
+* {
+  scrollbar-color: #D6D0C5 #F8F7F3;
+  scrollbar-width: thin;
+}
+
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #F8F7F3;
+}
+
+*::-webkit-scrollbar-thumb {
+  border: 2px solid #F8F7F3;
+  border-radius: 999px;
+  background: #D6D0C5;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #174A3A;
+}
+
+.admin-session-check {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: #F8F7F3;
+}
+
+.admin-session-check::before {
+  content: "";
+  width: 60px;
+  height: 60px;
+  background-image: url("/varnika-flower-emerald.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  filter: drop-shadow(0 6px 18px rgba(16, 57, 45, 0.12));
+  animation: varnika-flower-step-90 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.admin-session-check::after {
+  content: "VARNIKA";
+  font-family: var(--font-brand, "Cinzel", "Cormorant Garamond", serif);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  color: #174A3A;
+  opacity: 0.9;
+  animation: varnika-text-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes varnika-flower-step-90 {
+  0%, 18% {
+    transform: rotate(0deg);
+  }
+  25%, 43% {
+    transform: rotate(90deg);
+  }
+  50%, 68% {
+    transform: rotate(180deg);
+  }
+  75%, 93% {
+    transform: rotate(270deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes varnika-text-pulse {
+  0%, 100% {
+    opacity: 0.65;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-session-check::before {
+    animation: none;
+  }
+  .admin-session-check::after {
+    animation: none;
+  }
+}
+
+.main-content {
+  margin-left: 240px;
+  min-width: 0;
+  min-height: 100vh;
+  background: #F8F7F3;
+}
+
+/* Keep search fields consistent across admin page filter toolbars. */
+.main-content :is(
+  .search-field,
+  .product-search,
+  .rental-search,
+  .referral-search,
+  .review-product-search,
+  .adm-search,
+  .admin-search-field,
+  .inventory-search,
+  .coupon-search
+) {
+  border-color: #D9D3C7;
+  border-radius: 9px;
+  background-color: #FFFFFF;
+  color: #174A3A;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.main-content :is(
+  .search-field,
+  .product-search,
+  .rental-search,
+  .referral-search,
+  .review-product-search,
+  .adm-search,
+  .admin-search-field,
+  .inventory-search,
+  .coupon-search
+):focus-within {
+  border-color: #174A3A;
+  box-shadow: 0 0 0 3px rgba(201, 164, 105, 0.22);
+}
+
+.main-content :is(
+  .search-field,
+  .product-search,
+  .rental-search,
+  .referral-search,
+  .review-product-search,
+  .adm-search,
+  .admin-search-field,
+  .inventory-search,
+  .coupon-search
+) > svg {
+  color: #174A3A;
+}
+
+.main-content :is(
+  .search-field,
+  .product-search,
+  .rental-search,
+  .referral-search,
+  .review-product-search,
+  .adm-search,
+  .admin-search-field,
+  .inventory-search,
+  .coupon-search
+) input {
+  color: #174A3A;
+  font-weight: 500;
+}
+
+.main-content :is(
+  .search-field,
+  .product-search,
+  .rental-search,
+  .referral-search,
+  .review-product-search,
+  .adm-search,
+  .admin-search-field,
+  .inventory-search,
+  .coupon-search
+) input::placeholder {
+  color: #174A3A;
+  opacity: 1;
+}
+
+@media (max-width: 1000px) {
+  .main-content > :is(
+    .dashboard,
+    .products-page,
+    .categories-page,
+    .orders-page,
+    .inventory-page,
+    .admin-management-page,
+    .coupons-page,
+    .adm-page,
+    .reviews-page,
+    .referrals-page,
+    .rentals-page
+  ) {
+    padding-right: clamp(14px, 2.2vw, 20px);
+    padding-left: clamp(14px, 2.2vw, 20px);
+  }
+
+  .main-content :is(.stats-container, .adm-stats, .referral-stats, .rental-stats) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .main-content :is(.stat-card, .adm-stat-card, .rental-stat-card) {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .main-content :is(.stats-container, .adm-stats, .referral-stats, .rental-stats) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 1000px) {
+  .main-content {
+    margin-left: 72px;
+  }
+}

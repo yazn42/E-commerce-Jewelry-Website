@@ -1,0 +1,214 @@
+:root {
+  /* Core Brand Colors */
+  --emerald: #174A3A;
+  --emerald-dark: #10392D;
+  --champagne: #E7D5AE;
+  --champagne-dark: #C9B27F;
+  --champagne-light: #FBF8F1;
+  --champagne-tint: rgba(231, 213, 174, 0.18);
+
+  /* Surface & Layout */
+  --bg-page: #F8F7F3;
+  --bg-card: #FFFFFF;
+  --bg-surface-subtle: #F3F1EC;
+  --border-color: #E6E1D8;
+  --border-subtle: #EFECE6;
+
+  /* Typography Colors */
+  --text-primary: #252820;
+  --text-secondary: #77776F;
+  --text-muted: #9E9E96;
+  --text-inverse: #FFFFFF;
+
+  /* Status Colors */
+  --color-success: #2F7655;
+  --color-success-bg: rgba(47, 118, 85, 0.1);
+  --color-warning: #B7791F;
+  --color-warning-bg: rgba(183, 121, 31, 0.1);
+  --color-error: #B94A48;
+  --color-error-bg: rgba(185, 74, 72, 0.1);
+
+  /* Font Families */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-brand: 'Cinzel', 'Cormorant Garamond', 'Plus Jakarta Sans', serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radius & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --shadow-subtle: 0 1px 3px rgba(37, 40, 32, 0.04), 0 1px 2px rgba(37, 40, 32, 0.02);
+  --shadow-card: 0 2px 8px rgba(37, 40, 32, 0.04), 0 1px 2px rgba(37, 40, 32, 0.02);
+  --shadow-elevated: 0 12px 32px rgba(23, 74, 58, 0.08), 0 4px 12px rgba(37, 40, 32, 0.04);
+
+  color-scheme: light;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: var(--bg-page);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: var(--font-sans);
+}
+
+input, select, textarea {
+  font-family: var(--font-sans);
+}
+
+code, pre {
+  font-family: var(--font-mono);
+}
+
+/* ==========================================================================
+   Universal Form & Filter Dropdowns (Luxury Emerald & Champagne Theme)
+   ========================================================================== */
+
+select,
+.admin-select,
+.admin-filter-select,
+select.status-filter,
+select.rental-filter,
+select.referral-filter,
+select.adm-filter,
+select.review-filter,
+select.inventory-status-filter {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  height: 38px;
+  min-height: 38px;
+  padding: 0 34px 0 12px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+  background-color: #FFFFFF;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2377776F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 14px 14px;
+  border: 1px solid var(--border-color, #E6E1D8);
+  border-radius: var(--radius-md, 8px);
+  box-shadow: 0 1px 2px rgba(37, 40, 32, 0.02);
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  box-sizing: border-box;
+}
+
+select::-ms-expand {
+  display: none;
+}
+
+select:hover:not(:disabled),
+.admin-select:hover:not(:disabled),
+.admin-filter-select:hover:not(:disabled),
+select.status-filter:hover:not(:disabled),
+select.rental-filter:hover:not(:disabled),
+select.referral-filter:hover:not(:disabled),
+select.adm-filter:hover:not(:disabled),
+select.review-filter:hover:not(:disabled),
+select.inventory-status-filter:hover:not(:disabled) {
+  border-color: #C9B27F;
+  background-color: #FAF9F6;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23174A3A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+}
+
+select:focus,
+.admin-select:focus,
+.admin-filter-select:focus,
+select.status-filter:focus,
+select.rental-filter:focus,
+select.referral-filter:focus,
+select.adm-filter:focus,
+select.review-filter:focus,
+select.inventory-status-filter:focus {
+  border-color: var(--emerald, #174A3A);
+  box-shadow: 0 0 0 3px rgba(23, 74, 58, 0.1);
+  background-color: #FFFFFF;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23174A3A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+}
+
+select:disabled,
+.admin-select:disabled,
+.admin-filter-select:disabled,
+select.status-filter:disabled,
+select.rental-filter:disabled,
+select.referral-filter:disabled,
+select.adm-filter:disabled,
+select.review-filter:disabled,
+select.inventory-status-filter:disabled {
+  background-color: #F3F1EC;
+  border-color: #EFECE6;
+  color: #9E9E96;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+select option {
+  background-color: #FFFFFF;
+  color: #252820;
+  font-size: 13px;
+  padding: 8px 12px;
+}
+
+/* ==========================================================================
+   Input Arrows & Spinners Cleanup (Universal Across All Admin Pages)
+   ========================================================================== */
+
+/* Remove unnecessary / redundant spinner arrows from all number input fields */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* Clean up search field decorations */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}

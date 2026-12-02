@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Subtle outer radiant guide ring -->
+  <circle cx="50" cy="50" r="46" stroke="#E7D5AE" stroke-width="0.75" stroke-opacity="0.4" stroke-dasharray="2 2" />
+  <circle cx="50" cy="50" r="43" stroke="#E7D5AE" stroke-width="0.5" stroke-opacity="0.6" />
+
+  <!-- 8 Cardinal & Diagonal Dots -->
+  <circle cx="50" cy="4" r="1.5" fill="#E7D5AE" />
+  <circle cx="50" cy="96" r="1.5" fill="#E7D5AE" />
+  <circle cx="4" cy="50" r="1.5" fill="#E7D5AE" />
+  <circle cx="96" cy="50" r="1.5" fill="#E7D5AE" />
+  <circle cx="17.5" cy="17.5" r="1.2" fill="#E7D5AE" />
+  <circle cx="82.5" cy="17.5" r="1.2" fill="#E7D5AE" />
+  <circle cx="17.5" cy="82.5" r="1.2" fill="#E7D5AE" />
+  <circle cx="82.5" cy="82.5" r="1.2" fill="#E7D5AE" />
+
+  <!-- Outer 8 Symmetrical Lotus Petals -->
+  <g stroke="#E7D5AE" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- North -->
+    <path d="M50 10 C43 24 41 36 50 43 C59 36 57 24 50 10 Z" fill="#E7D5AE" fill-opacity="0.12" />
+    <path d="M50 10 L50 43" stroke-width="0.8" stroke-opacity="0.7" />
+    <!-- South -->
+    <path d="M50 90 C43 76 41 64 50 57 C59 64 57 76 50 90 Z" fill="#E7D5AE" fill-opacity="0.12" />
+    <path d="M50 90 L50 57" stroke-width="0.8" stroke-opacity="0.7" />
+    <!-- East -->
+    <path d="M90 50 C76 43 64 41 57 50 C64 59 76 57 90 50 Z" fill="#E7D5AE" fill-opacity="0.12" />
+    <path d="M90 50 L57 50" stroke-width="0.8" stroke-opacity="0.7" />
+    <!-- West -->
+    <path d="M10 50 C24 43 36 41 43 50 C36 59 24 57 10 50 Z" fill="#E7D5AE" fill-opacity="0.12" />
+    <path d="M10 50 L43 50" stroke-width="0.8" stroke-opacity="0.7" />
+
+    <!-- North-East -->
+    <path d="M78.3 21.7 C66.8 30.5 57.6 37.4 62.7 44.5 C69.8 49.6 76.7 40.4 85.5 28.9 Z" fill="#E7D5AE" fill-opacity="0.08" />
+    <path d="M78.3 21.7 L55 45" stroke-width="0.7" stroke-opacity="0.6" />
+    <!-- South-East -->
+    <path d="M78.3 78.3 C69.5 66.8 62.6 57.6 55.5 62.7 C50.4 69.8 59.6 76.7 71.1 85.5 Z" fill="#E7D5AE" fill-opacity="0.08" />
+    <path d="M78.3 78.3 L55 55" stroke-width="0.7" stroke-opacity="0.6" />
+    <!-- South-West -->
+    <path d="M21.7 78.3 C33.2 69.5 42.4 62.6 37.3 55.5 C30.2 50.4 23.3 59.6 14.5 71.1 Z" fill="#E7D5AE" fill-opacity="0.08" />
+    <path d="M21.7 78.3 L45 55" stroke-width="0.7" stroke-opacity="0.6" />
+    <!-- North-West -->
+    <path d="M21.7 21.7 C30.5 33.2 37.4 42.4 44.5 37.3 C49.6 30.2 40.4 23.3 28.9 14.5 Z" fill="#E7D5AE" fill-opacity="0.08" />
+    <path d="M21.7 21.7 L45 45" stroke-width="0.7" stroke-opacity="0.6" />
+  </g>
+
+  <!-- Mid-Layer Filigree Flower -->
+  <g stroke="#E7D5AE" stroke-width="1" stroke-linecap="round" fill="none">
+    <circle cx="50" cy="50" r="18" stroke-width="0.9" />
+    <circle cx="50" cy="50" r="12" stroke-width="0.7" stroke-dasharray="1.5 1.5" />
+    <circle cx="50" cy="50" r="6" fill="#E7D5AE" />
+    <circle cx="50" cy="50" r="2.5" fill="#174A3A" />
+  </g>
+
+  <!-- Floral Diamond Accents -->
+  <polygon points="50,22 52,25 50,28 48,25" fill="#E7D5AE" />
+  <polygon points="50,78 52,75 50,72 48,75" fill="#E7D5AE" />
+  <polygon points="22,50 25,52 28,50 25,48" fill="#E7D5AE" />
+  <polygon points="78,50 75,52 72,50 75,48" fill="#E7D5AE" />
+</svg>

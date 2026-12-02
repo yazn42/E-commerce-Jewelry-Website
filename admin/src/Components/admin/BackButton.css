@@ -1,0 +1,21 @@
+.admin-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  padding: 4px 8px;
+  border: 1px solid var(--border-color, #E6E1D8);
+  border-radius: 6px;
+  background: var(--bg-card, #FFFFFF);
+  color: var(--emerald, #174A3A);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.admin-back-button:hover {
+  background: #F8F7F3;
+  color: var(--emerald-dark, #10392D);
+  border-color: var(--emerald, #174A3A);
+}

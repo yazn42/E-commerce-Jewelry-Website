@@ -1,0 +1,142 @@
+.logout-confirmation-backdrop {
+  position: fixed;
+  z-index: 2200;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(16, 57, 45, 0.45);
+  backdrop-filter: blur(4px);
+}
+
+.logout-confirmation-modal {
+  position: relative;
+  width: min(100%, 420px);
+  padding: 28px;
+  border: 1px solid #E6E1D8;
+  border-radius: 16px;
+  background: #FFFFFF;
+  box-shadow: 0 24px 60px rgba(16, 57, 45, 0.18);
+  color: #252820;
+}
+
+.logout-confirmation-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  margin-bottom: 18px;
+  border: 1px solid rgba(231, 213, 174, 0.6);
+  border-radius: 12px;
+  background: rgba(23, 74, 58, 0.08);
+  color: #174A3A;
+}
+
+.logout-confirmation-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid #E6E1D8;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #77776F;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.logout-confirmation-close:hover:not(:disabled) {
+  background: #F8F7F3;
+  color: #174A3A;
+  border-color: #174A3A;
+}
+
+.logout-confirmation-modal h2 {
+  margin: 0;
+  color: #252820;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.logout-confirmation-modal > p:not(.logout-confirmation-error) {
+  margin: 8px 0 22px;
+  color: #77776F;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.logout-confirmation-error {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border: 1px solid rgba(185, 74, 72, 0.25);
+  border-radius: 8px;
+  background: rgba(185, 74, 72, 0.08);
+  color: #B94A48;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.logout-confirmation-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.logout-confirmation-actions button {
+  min-height: 38px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.logout-confirmation-actions .logout-cancel-button {
+  border: 1px solid #E6E1D8;
+  background: #FFFFFF;
+  color: #252820;
+}
+
+.logout-confirmation-actions .logout-cancel-button:hover:not(:disabled) {
+  background: #F8F7F3;
+  border-color: #D6D0C5;
+  color: #174A3A;
+}
+
+.logout-confirmation-actions .logout-confirm-button {
+  border: 1px solid #174A3A;
+  background: #174A3A;
+  color: #FFFFFF;
+  box-shadow: 0 2px 6px rgba(23, 74, 58, 0.15);
+}
+
+.logout-confirmation-actions .logout-confirm-button:hover:not(:disabled) {
+  background: #10392D;
+  border-color: #10392D;
+}
+
+.logout-confirmation-actions button:disabled,
+.logout-confirmation-close:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.logout-confirmation-actions button:focus-visible,
+.logout-confirmation-close:focus-visible {
+  outline: 2px solid #174A3A;
+  outline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+  .logout-confirmation-modal {
+    padding: 22px;
+  }
+}

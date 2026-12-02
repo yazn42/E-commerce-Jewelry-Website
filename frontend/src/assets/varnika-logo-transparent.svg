@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 56" fill="none">
+  <!-- Floral Emblem Icon on Left -->
+  <g transform="translate(6, 4) scale(0.48)">
+    <circle cx="50" cy="50" r="46" stroke="#E7D5AE" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="2 2" />
+    <circle cx="50" cy="50" r="43" stroke="#E7D5AE" stroke-width="0.75" stroke-opacity="0.7" />
+
+    <circle cx="50" cy="4" r="1.8" fill="#E7D5AE" />
+    <circle cx="50" cy="96" r="1.8" fill="#E7D5AE" />
+    <circle cx="4" cy="50" r="1.8" fill="#E7D5AE" />
+    <circle cx="96" cy="50" r="1.8" fill="#E7D5AE" />
+    <circle cx="17.5" cy="17.5" r="1.4" fill="#E7D5AE" />
+    <circle cx="82.5" cy="17.5" r="1.4" fill="#E7D5AE" />
+    <circle cx="17.5" cy="82.5" r="1.4" fill="#E7D5AE" />
+    <circle cx="82.5" cy="82.5" r="1.4" fill="#E7D5AE" />
+
+    <g stroke="#E7D5AE" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M50 10 C43 24 41 36 50 43 C59 36 57 24 50 10 Z" fill="#E7D5AE" fill-opacity="0.18" />
+      <path d="M50 10 L50 43" stroke-width="0.9" stroke-opacity="0.8" />
+      <path d="M50 90 C43 76 41 64 50 57 C59 64 57 76 50 90 Z" fill="#E7D5AE" fill-opacity="0.18" />
+      <path d="M50 90 L50 57" stroke-width="0.9" stroke-opacity="0.8" />
+      <path d="M90 50 C76 43 64 41 57 50 C64 59 76 57 90 50 Z" fill="#E7D5AE" fill-opacity="0.18" />
+      <path d="M90 50 L57 50" stroke-width="0.9" stroke-opacity="0.8" />
+      <path d="M10 50 C24 43 36 41 43 50 C36 59 24 57 10 50 Z" fill="#E7D5AE" fill-opacity="0.18" />
+      <path d="M10 50 L43 50" stroke-width="0.9" stroke-opacity="0.8" />
+
+      <path d="M78.3 21.7 C66.8 30.5 57.6 37.4 62.7 44.5 C69.8 49.6 76.7 40.4 85.5 28.9 Z" fill="#E7D5AE" fill-opacity="0.12" />
+      <path d="M78.3 78.3 C69.5 66.8 62.6 57.6 55.5 62.7 C50.4 69.8 59.6 76.7 71.1 85.5 Z" fill="#E7D5AE" fill-opacity="0.12" />
+      <path d="M21.7 78.3 C33.2 69.5 42.4 62.6 37.3 55.5 C30.2 50.4 23.3 59.6 14.5 71.1 Z" fill="#E7D5AE" fill-opacity="0.12" />
+      <path d="M21.7 21.7 C30.5 33.2 37.4 42.4 44.5 37.3 C49.6 30.2 40.4 23.3 28.9 14.5 Z" fill="#E7D5AE" fill-opacity="0.12" />
+    </g>
+
+    <g stroke="#E7D5AE" stroke-width="1.1" stroke-linecap="round" fill="none">
+      <circle cx="50" cy="50" r="18" stroke-width="1" />
+      <circle cx="50" cy="50" r="12" stroke-width="0.8" stroke-dasharray="2 2" />
+      <circle cx="50" cy="50" r="6" fill="#E7D5AE" />
+      <circle cx="50" cy="2.5" fill="#174A3A" />
+    </g>
+
+    <polygon points="50,22 52,25 50,28 48,25" fill="#E7D5AE" />
+    <polygon points="50,78 52,75 50,72 48,75" fill="#E7D5AE" />
+    <polygon points="22,50 25,52 28,50 25,48" fill="#E7D5AE" />
+    <polygon points="78,50 75,52 72,50 75,48" fill="#E7D5AE" />
+  </g>
+
+  <!-- Typography: VARNIKA -->
+  <text x="66" y="30" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" letter-spacing="0.22em" fill="#E7D5AE">
+    VARNIKA
+  </text>
+
+  <!-- Thin decorative underline divider -->
+  <line x1="68" y1="36" x2="310" y2="36" stroke="#E7D5AE" stroke-width="0.75" stroke-opacity="0.5" />
+
+  <!-- Subtitle: FINE JEWELLERY -->
+  <text x="69" y="47" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="7.8" font-weight="500" letter-spacing="0.42em" fill="#E7D5AE" fill-opacity="0.95">
+    FINE JEWELLERY
+  </text>
+</svg>

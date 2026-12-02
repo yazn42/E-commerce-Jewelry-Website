@@ -1,0 +1,357 @@
+/* Shared typography for every authenticated admin-panel page with Emerald & Champagne Luxury Theme */
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) {
+  --admin-font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --admin-heading-font: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --admin-text-primary: #252820;
+  --admin-text-secondary: #77776F;
+
+  color: var(--admin-text-primary);
+  font-family: var(--admin-font-family) !important;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) * {
+  font-family: var(--admin-font-family) !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(h1, h2, h3, h4) {
+  font-family: var(--admin-heading-font) !important;
+  color: var(--admin-text-primary) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.015em;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) h1 {
+  font-size: 26px !important;
+  line-height: 1.25;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) h2 {
+  font-size: 16px !important;
+  line-height: 1.35;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) h3 {
+  font-size: 14px !important;
+  line-height: 1.4;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(p:not([role="alert"]), small, label, .adm-row-secondary, [class*="secondary"], [class*="muted"], [class*="description"], [class*="hint"], [class*="email"], [class*="date"], [class*="subtitle"], [class*="meta"]) {
+  color: var(--admin-text-secondary) !important;
+  font-weight: 400 !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) p {
+  font-size: 13px !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(td:not(.stars), label) {
+  font-size: 13px !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) table td:not(.stars) {
+  color: var(--admin-text-secondary) !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) table td strong {
+  color: var(--admin-text-primary) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(.product-name strong, .category-name, .coupon-code, .order-customer, .order-id, .rental-id, .rental-payment, .referral-id, .adm-row strong) {
+  color: var(--admin-text-primary) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(.order-products, .order-date, .coupon-usage, .coupon-date, .category-description, .referral-date, .referral-reward) {
+  color: var(--admin-text-secondary) !important;
+  font-size: 13px !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(.adm-row-secondary, .coupon-main > span, .rental-row span, .review-product-info span) {
+  color: var(--admin-text-secondary) !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(.category-description, .product-description) {
+  font-weight: 400 !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) th {
+  color: var(--admin-text-secondary) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(strong, b) {
+  color: var(--admin-text-primary) !important;
+  font-weight: 600 !important;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) :is(button, input, select, textarea) {
+  font-family: var(--admin-font-family) !important;
+  font-size: 13px;
+}
+
+.main-content > :is(
+  .dashboard,
+  .products-page,
+  .categories-page,
+  .orders-page,
+  .inventory-page,
+  .admin-management-page,
+  .coupons-page,
+  .adm-page,
+  .reviews-page,
+  .referrals-page,
+  .rentals-page
+) button {
+  font-weight: 600;
+}
+
+.main-content > .dashboard .stat-info h2 {
+  font-family: var(--admin-heading-font) !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  color: var(--admin-text-primary) !important;
+}
+
+@media (max-width: 700px) {
+  .main-content > :is(
+    .dashboard,
+    .products-page,
+    .categories-page,
+    .orders-page,
+    .inventory-page,
+    .admin-management-page,
+    .coupons-page,
+    .adm-page,
+    .reviews-page,
+    .referrals-page,
+    .rentals-page
+  ) h1 {
+    font-size: 22px !important;
+  }
+}

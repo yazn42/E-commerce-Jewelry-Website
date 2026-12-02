@@ -1,0 +1,35 @@
+.admin-skeleton {
+  display: block;
+  min-height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    #e3dfd7 20%,
+    #f7f4ee 40%,
+    #e3dfd7 60%
+  );
+  background-size: 220% 100%;
+  animation: admin-skeleton-shimmer 1.35s ease-in-out infinite;
+}
+
+.admin-skeleton-table-row td {
+  pointer-events: none;
+}
+
+.admin-skeleton-table-row .admin-skeleton {
+  height: 14px;
+  max-width: 100%;
+}
+
+@keyframes admin-skeleton-shimmer {
+  to {
+    background-position-x: -220%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-skeleton {
+    animation: none;
+    background-position: 50% 0;
+  }
+}
